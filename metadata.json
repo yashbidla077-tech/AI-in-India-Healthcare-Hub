@@ -1,0 +1,6 @@
+{
+  "name": "AI India Healthcare Hub",
+  "description": "An interactive educational platform exploring how Artificial Intelligence and digital health infrastructure are transforming India's healthcare ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
